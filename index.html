@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BantuIn – Urusan Sehari-hari Lebih Mudah di Tembalang</title>
+<meta name="description" content="BantuIn menghubungkan kamu yang membutuhkan bantuan dengan individu yang siap membantu kebutuhan sehari-hari di sekitar Tembalang, Semarang. Daftarkan minatmu sekarang.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="w">
+    <a class="brand" href="#beranda" aria-label="BantuIn, ke beranda"><img src="assets/logo.svg" alt="BantuIn"></a>
+    <button class="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="menu" id="menu">
+      <a href="#beranda">Beranda</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#cara-kerja">Cara Kerja</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn" href="#daftar">Daftar Minat</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="beranda">
+  <div class="w">
+    <div>
+      <span class="eyebrow">Segera hadir di Tembalang, Semarang</span>
+      <h1>Urusan Sehari-hari Lebih Mudah Bersama <span>BantuIn</span></h1>
+      <p class="lead">BantuIn menghubungkan kamu yang membutuhkan bantuan dengan individu yang siap membantu berbagai kebutuhan sehari-hari di sekitar Tembalang.</p>
+      <a class="btn" href="#daftar">Daftar Minat Sekarang</a>
+      <p class="note">BantuIn masih dalam tahap pengembangan.</p>
+    </div>
+    <svg viewBox="0 0 520 460" role="img" aria-label="Ilustrasi dua orang saling membantu: satu mengantarkan paket, satu menerima">
+      <path d="M70 230C40 120 150 30 270 50s210 70 200 190-80 200-210 190S100 340 70 230z" fill="var(--light)"/>
+      <circle cx="450" cy="80" r="26" fill="var(--coral)"/>
+      <circle cx="60" cy="380" r="16" fill="var(--cyan)"/>
+      <ellipse cx="260" cy="408" rx="190" ry="14" fill="var(--blue)" opacity=".15"/>
+      <!-- Tasker -->
+      <g>
+        <rect x="120" y="250" width="70" height="150" rx="30" fill="#19345B"/>
+        <circle cx="155" cy="205" r="34" fill="#F2C9A5"/>
+        <path d="M121 200a34 34 0 0168 0c-14-14-48-18-68 0z" fill="#19345B"/>
+        <path d="M185 290l75-20" stroke="#19345B" stroke-width="22" stroke-linecap="round"/>
+        <rect x="248" y="228" width="64" height="56" rx="10" fill="#FF8A6B"/>
+        <path d="M248 250h64M280 228v22" stroke="#fff" stroke-width="5"/>
+        <rect x="130" y="380" width="22" height="30" rx="8" fill="#3478D4"/><rect x="160" y="380" width="22" height="30" rx="8" fill="#3478D4"/>
+      </g>
+      <!-- Requester -->
+      <g>
+        <rect x="350" y="255" width="76" height="145" rx="32" fill="#3478D4"/>
+        <circle cx="388" cy="210" r="34" fill="#E8B48C"/>
+        <path d="M354 208c0-30 20-42 40-40 24 2 32 20 28 44-10-18-38-24-68-4z" fill="#19345B"/>
+        <path d="M356 290l-42-8" stroke="#3478D4" stroke-width="22" stroke-linecap="round"/>
+        <rect x="364" y="380" width="22" height="30" rx="8" fill="#19345B"/><rect x="394" y="380" width="22" height="30" rx="8" fill="#19345B"/>
+      </g>
+      <g class="float"><rect x="150" y="96" width="132" height="42" rx="21" fill="var(--surface)"/><circle cx="174" cy="117" r="9" fill="#3478D4"/><text x="192" y="122" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600" fill="#19345B">Antar Barang</text></g>
+      <g class="float b"><rect x="330" y="140" width="128" height="42" rx="21" fill="var(--surface)"/><circle cx="354" cy="161" r="9" fill="#FF8A6B"/><text x="372" y="166" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600" fill="#19345B">Titip Beli</text></g>
+    </svg>
+  </div>
+</section>
+
+<!-- MASALAH & SOLUSI -->
+<section class="alt" id="masalah">
+  <div class="w split">
+    <div class="rv">
+      <span class="eyebrow">Pernah mengalaminya?</span>
+      <h2>Ada banyak urusan, tapi waktu dan tenaga terbatas</h2>
+      <ul class="problems">
+        <li><span class="dot"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Waktu yang mepet</b><span>Jadwal kuliah dan kerja padat, sementara tugas kecil terus menumpuk.</span></div></li>
+        <li><span class="dot"><svg class="i" viewBox="0 0 24 24"><path d="M12 21s7-6 7-12a7 7 0 10-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><div><b>Jarak yang jauh</b><span>Barang perlu diambil atau diantar ke tempat yang tidak searah.</span></div></li>
+        <li><span class="dot"><svg class="i" viewBox="0 0 24 24"><path d="M5 17h14M6 17l1-6h10l1 6M8 11l1-4h6l1 4"/><circle cx="8" cy="19" r="1.5"/><circle cx="16" cy="19" r="1.5"/></svg></span><div><b>Tanpa kendaraan</b><span>Tidak semua orang punya motor atau mobil untuk bepergian.</span></div></li>
+        <li><span class="dot"><svg class="i" viewBox="0 0 24 24"><path d="M6 7h12l1 13H5z"/><path d="M9 7a3 3 0 016 0"/></svg></span><div><b>Tenaga yang terbatas</b><span>Sedang sakit, lelah, atau sekadar butuh bantuan membawa barang.</span></div></li>
+      </ul>
+    </div>
+    <div class="sol rv">
+      <h3>BantuIn hadir untuk mempertemukan</h3>
+      <p>BantuIn adalah platform yang mempertemukan orang yang membutuhkan bantuan dengan individu yang bersedia mengerjakan tugas tersebut. Urusanmu terbantu, dan ada orang di sekitarmu yang mendapat penghasilan tambahan.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MANFAAT -->
+<section id="manfaat">
+  <div class="w">
+    <span class="eyebrow">Kenapa BantuIn</span>
+    <h2>Tiga alasan untuk saling membantu</h2>
+    <div class="benefits">
+      <div class="ben rv"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span><div><h3>Lebih Praktis</h3><p>Membantu menyelesaikan berbagai kebutuhan sehari-hari melalui satu platform.</p></div></div>
+      <div class="ben rv"><span class="ic" style="background:var(--navy)"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9 9.5c0-1 1.3-1.5 3-1.5s3 .6 3 1.8c0 2.2-6 1.2-6 3.6 0 1.100 1.300 1.600 3 1.600s3-.6 3-1.500"/></svg></span><div><h3>Peluang Penghasilan Tambahan</h3><p>Memberikan kesempatan bagi Tasker untuk memperoleh imbalan dari pekerjaan yang dilakukan.</p></div></div>
+      <div class="ben rv"><span class="ic" style="background:var(--coral)"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><h3>Fleksibel</h3><p>Requester dapat menyampaikan kebutuhan bantuan, sementara Tasker dapat memilih pekerjaan sesuai kemampuan dan ketersediaannya.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- LAYANAN -->
+<section class="alt" id="layanan">
+  <div class="w">
+    <span class="eyebrow">Layanan yang direncanakan</span>
+    <h2>Bantuan untuk kebutuhan sederhana di sekitarmu</h2>
+    <div class="cats">
+      <div class="cat rv"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></span><h3>Ambil Barang</h3><p>Jemput paket atau barang</p></div>
+      <div class="cat rv"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><h3>Antar Barang</h3><p>Kirim barang ke tujuan</p></div>
+      <div class="cat rv"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M6 7h12l1 13H5z"/><path d="M9 7a3 3 0 016 0"/></svg></span><h3>Titip Beli</h3><p>Beli kebutuhan harian</p></div>
+      <div class="cat rv"><span class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg></span><h3>Bantuan Ringan</h3><p>Pekerjaan ringan sehari-hari</p></div>
+      <div class="cat rv"><span class="ic"><svg class="i" viewBox="0 0 24 24" style="stroke-width:3.4"><path d="M5 12h.01M12 12h.01M19 12h.01"/></svg></span><h3>Kebutuhan Lainnya</h3><p>Tugas sederhana lainnya</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CARA KERJA -->
+<section id="cara-kerja">
+  <div class="w">
+    <span class="eyebrow">Cara kerja</span>
+    <h2>Mudah dipahami, lima langkah saja</h2>
+    <div class="tabs" role="tablist" aria-label="Pilih peran">
+      <button class="tab" role="tab" id="t-req" aria-selected="true" aria-controls="p-req">Requester</button>
+      <button class="tab" role="tab" id="t-tsk" aria-selected="false" aria-controls="p-tsk">Tasker</button>
+    </div>
+    <ol class="steps on" id="p-req" role="tabpanel" aria-labelledby="t-req">
+      <li>Memilih kategori layanan</li><li>Mengisi detail kebutuhan</li><li>Melihat estimasi biaya</li><li>Mengonfirmasi pesanan</li><li>Memantau pengerjaan task</li>
+    </ol>
+    <ol class="steps" id="p-tsk" role="tabpanel" aria-labelledby="t-tsk">
+      <li>Mendaftar sebagai Tasker</li><li>Melengkapi profil</li><li>Melalui proses verifikasi</li><li>Melihat task yang tersedia</li><li>Memilih pekerjaan sesuai kemampuan dan ketersediaan</li>
+    </ol>
+  </div>
+</section>
+
+<!-- BUKTI SOSIAL -->
+<section class="proof" id="bukti">
+  <div class="w">
+    <span class="eyebrow">Hasil survei awal</span>
+    <h2>BantuIn Berangkat dari Kebutuhan Nyata</h2>
+    <div class="stats">
+      <div class="stat rv"><b>79,4%</b><p>responden membutuhkan bantuan setidaknya dua kali dalam sebulan terakhir.</p><div class="bar" aria-hidden="true"><i data-w="79.4"></i></div></div>
+      <div class="stat rv"><b>85,3%</b><p>responden memberikan penilaian 4–5 dari skala 5 terhadap relevansi ide BantuIn.</p><div class="bar" aria-hidden="true"><i data-w="85.3"></i></div></div>
+    </div>
+    <p class="src">Sumber: Survei awal BantuIn, 34 responden.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="w">
+    <div style="text-align:center"><span class="eyebrow">FAQ</span><h2>Pertanyaan yang sering muncul</h2></div>
+    <div class="faq">
+      <div class="q"><button aria-expanded="false" aria-controls="a1" id="b1">Apa itu BantuIn?</button><div id="a1" role="region" aria-labelledby="b1"><p>BantuIn adalah platform digital yang menghubungkan orang yang membutuhkan bantuan (Requester) dengan individu yang bersedia mengerjakan tugas dan memperoleh imbalan (Tasker). Saat ini BantuIn masih dalam tahap pengembangan.</p></div></div>
+      <div class="q"><button aria-expanded="false" aria-controls="a2" id="b2">Siapa yang dapat menggunakan BantuIn?</button><div id="a2" role="region" aria-labelledby="b2"><p>Mahasiswa dan masyarakat umum di sekitar Tembalang yang membutuhkan bantuan sebagai Requester, atau yang ingin mengerjakan tugas dan mendapat imbalan sebagai Tasker.</p></div></div>
+      <div class="q"><button aria-expanded="false" aria-controls="a3" id="b3">Apa saja layanan yang direncanakan?</button><div id="a3" role="region" aria-labelledby="b3"><p>Ambil Barang, Antar Barang, Titip Beli, Bantuan Ringan, dan Kebutuhan Lainnya yang sederhana.</p></div></div>
+      <div class="q"><button aria-expanded="false" aria-controls="a4" id="b4">Bagaimana cara menjadi Tasker?</button><div id="a4" role="region" aria-labelledby="b4"><p>Mendaftar sebagai Tasker, melengkapi profil, lalu melalui proses verifikasi. Setelah itu kamu dapat melihat dan memilih task yang sesuai. Untuk saat ini, daftarkan minatmu lewat formulir di bawah.</p></div></div>
+      <div class="q"><button aria-expanded="false" aria-controls="a5" id="b5">Di mana wilayah layanan BantuIn?</button><div id="a5" role="region" aria-labelledby="b5"><p>BantuIn berfokus pada wilayah Tembalang, Semarang.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA & FORM -->
+<section class="cta" id="daftar">
+  <div class="w">
+    <div>
+      <h2>Siap Saling Membantu Bersama BantuIn?</h2>
+      <p class="lead">Daftarkan minatmu dan jadilah bagian dari BantuIn.</p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <div class="fld"><label for="nama">Nama lengkap</label><input type="text" id="nama" name="nama" autocomplete="name" placeholder="Nama lengkapmu"><span class="err" hidden></span></div>
+      <div class="fld"><label for="wa">Nomor WhatsApp</label><input type="tel" id="wa" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="Contoh: 081234567890"><span class="err" hidden></span></div>
+      <div class="fld"><label for="dom">Domisili</label><input type="text" id="dom" name="domisili" placeholder="Contoh: Tembalang, Semarang"><span class="err" hidden></span></div>
+      <fieldset class="fld"><legend>Aku ingin bergabung sebagai</legend>
+        <div class="opts"><label><input type="radio" name="peran" value="Requester"> Requester</label><label><input type="radio" name="peran" value="Tasker"> Tasker</label></div><span class="err" hidden></span>
+      </fieldset>
+      <fieldset class="fld hide" id="g-req"><legend>Layanan yang kamu butuhkan</legend>
+        <div class="opts"><label><input type="radio" name="layanan" value="Ambil Barang"> Ambil Barang</label><label><input type="radio" name="layanan" value="Antar Barang"> Antar Barang</label><label><input type="radio" name="layanan" value="Titip Beli"> Titip Beli</label><label><input type="radio" name="layanan" value="Bantuan Ringan"> Bantuan Ringan</label><label><input type="radio" name="layanan" value="Kebutuhan Lainnya"> Kebutuhan Lainnya</label></div><span class="err" hidden></span>
+      </fieldset>
+      <fieldset class="fld hide" id="g-tsk"><legend>Pekerjaan yang kamu minati (boleh lebih dari satu)</legend>
+        <div class="opts"><label><input type="checkbox" name="pekerjaan" value="Ambil Barang"> Ambil Barang</label><label><input type="checkbox" name="pekerjaan" value="Antar Barang"> Antar Barang</label><label><input type="checkbox" name="pekerjaan" value="Titip Beli"> Titip Beli</label><label><input type="checkbox" name="pekerjaan" value="Bantuan Ringan"> Bantuan Ringan</label><label><input type="checkbox" name="pekerjaan" value="Kebutuhan Lainnya"> Kebutuhan Lainnya</label></div><span class="err" hidden></span>
+      </fieldset>
+      <button class="btn" type="submit">Daftar Minat Sekarang</button>
+      <p class="ok" id="ok" role="status" hidden></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="w">
+    <div><a class="brand" href="#beranda"><img src="assets/logo.svg" alt="BantuIn"></a><p>Platform yang menghubungkan orang yang membutuhkan bantuan dengan individu yang siap membantu kebutuhan sehari-hari.</p></div>
+    <div><b style="color:#fff">Wilayah fokus</b><p>Tembalang, Semarang</p><p>BantuIn masih dalam tahap pengembangan.</p></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
