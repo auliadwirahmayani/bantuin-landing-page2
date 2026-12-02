@@ -1,6 +1,6 @@
 // Isi dengan URL endpoint formulir (mis. Formspree/Google Apps Script) agar data minat tersimpan.
 // Jika kosong, formulir hanya divalidasi dan menampilkan pesan mode pratinjau.
-const FORM_ENDPOINT = "";
+const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbyG70i1ZGZIkF29p8z__fP7gZYVluEpl9wio78Y4QW7T73Ld6pVWvXNixyC7VbEPK_3lw/exec";
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
