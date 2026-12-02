@@ -83,15 +83,26 @@ form.addEventListener("submit", async e => {
     ok.hidden = false;
     return;
   }
-  try {
-    const res = await fetch(FORM_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(data) });
-    if (!res.ok) throw new Error();
-    form.reset();
-    gReq.classList.add("hide"); gTsk.classList.add("hide");
-    ok.textContent = "Terima kasih! Minatmu sudah kami terima. Kami akan menghubungi lewat WhatsApp saat BantuIn siap.";
-  } catch {
-    ok.textContent = "Maaf, data belum terkirim. Coba lagi beberapa saat.";
-  }
+try {
+  await fetch(FORM_ENDPOINT, {
+    method: "POST",
+    mode: "no-cors",
+    redirect: "follow",
+    headers: {
+      "Content-Type": "text/plain;charset=utf-8"
+    },
+    body: JSON.stringify(data)
+  });
+
+  form.reset();
+  gReq.classList.add("hide");
+  gTsk.classList.add("hide");
+
+  ok.textContent = "Terima kasih! Permintaan pendaftaran sedang diproses. Tim BantuIn akan menghubungi melalui WhatsApp.";
+} catch (error) {
+  console.error("Gagal mengirim formulir:", error);
+  ok.textContent = "Maaf, pengiriman formulir gagal. Silakan coba lagi.";
+}
   ok.hidden = false;
 });
 
